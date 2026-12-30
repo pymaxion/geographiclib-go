@@ -212,7 +212,7 @@ fmt.Printf("The area is %.1f m^2.\n", r.S12Area)
 ```
 
 ## Computing waypoints
-Consider the geodesic between Beijing Airport (40.1N, 116.6E) and San Fransisco Airport (37.6N, 122.4W). Compute waypoints and azimuths at intervals of 1000 km using `Geodesic.InverseLine()` and `Line.PositionWithCapabilities()`:
+Consider the geodesic between Beijing Airport (40.1N, 116.6E) and San Francisco Airport (37.6N, 122.4W). Compute waypoints and azimuths at intervals of 1000 km using `Geodesic.InverseLine()` and `Line.PositionWithCapabilities()`:
 ```go
 l := geodesic.WGS84.InverseLine(40.1, 116.6, 37.6, -122.4)
 ds := 1000e3

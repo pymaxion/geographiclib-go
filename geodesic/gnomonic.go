@@ -51,7 +51,7 @@ are:
   - Declare that the projection is undefined for an ellipsoid.
   - Project to a tangent plane from the center of the ellipsoid. This causes great
     ellipses to appear as straight lines in the projection; i.e., it generalizes the
-    spherical great circle to a great ellipse. This was proposed by independently by
+    spherical great circle to a great ellipse. This was proposed independently by
     Bowring and Williams in 1997.
   - Project to the conformal sphere with the constant of integration chosen so
     that the values of the latitude match for the center point and perform a central
