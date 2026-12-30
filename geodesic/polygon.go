@@ -146,8 +146,8 @@ Compute returns the results of the polygon area/perimeter calculation so far.
 	reverse - if true, then clockwise (instead of counter-clockwise) traversal counts
 	  as a positive area.
 	sign - if true, then return a signed result for the area if the polygon is
-	  traversed in the "wrong" direction instead of returning the area for the rest of
-	  the earth.
+	  traversed in the "wrong" direction instead of returning the area for the
+	  complementary region.
 
 More points can be added to the polygon after this call.
 */
@@ -180,7 +180,7 @@ than if AddPoint and Compute are used.
 	reverse - if true then clockwise (instead of counter-clockwise) traversal counts as
 	  a positive area.
 	sign - if true then return a signed result for the area if the polygon is traversed
-	  in the "wrong" direction instead of returning the area for the rest of the earth.
+	  in the "wrong" direction instead of returning the area for the complementary region.
 */
 func (p *PolygonArea) TestPoint(lat, lon float64, reverse, sign bool) PolygonResult {
 	if p.num == 0 {
@@ -230,7 +230,7 @@ returned are less accurate than if AddPoint and Compute are used.
 	reverse - if true then clockwise (instead of counter-clockwise) traversal counts as
 	  a positive area.
 	sign - if true then return a signed result for the area if the polygon is traversed
-	  in the "wrong" direction instead of returning the area for the rest of the earth.
+	  in the "wrong" direction instead of returning the area for the complementary region.
 */
 func (p *PolygonArea) TestEdge(azi, s float64, reverse, sign bool) PolygonResult {
 	if p.num == 0 { // we don't have a starting point!
